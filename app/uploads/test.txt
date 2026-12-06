@@ -1,0 +1,2 @@
+Cloud storage laboratory work
+File for testing cloud storage upload and download.
